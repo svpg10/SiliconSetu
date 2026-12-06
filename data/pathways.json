@@ -1,0 +1,83 @@
+[
+  {
+    "id": "rtl-design",
+    "title": "RTL Design",
+    "what_the_job_is": "Write the hardware description (Verilog/SystemVerilog) of a chip's logic: datapaths, controllers, interfaces.",
+    "core_skills": ["Digital logic", "Verilog / SystemVerilog", "FSMs and pipelining", "Clock domain crossing", "Static timing basics", "Bus protocols (AXI)"],
+    "free_resources": [
+      { "title": "HDLBits", "url": "https://hdlbits.01xz.net" },
+      { "title": "NPTEL: Hardware Modeling Using Verilog", "url": "https://nptel.ac.in/courses/106105165" },
+      { "title": "EDA Playground", "url": "https://www.edaplayground.com" }
+    ],
+    "government_programmes": ["c2s", "chipin"],
+    "first_steps": [
+      "Finish the HDLBits problem set",
+      "Complete the NPTEL Verilog course",
+      "Build a UART, a FIFO and a small CPU with testbenches",
+      "Synthesize your designs with Yosys and read the reports",
+      "Put everything on GitHub with READMEs"
+    ],
+    "sources": [{ "title": "NPTEL", "url": "https://nptel.ac.in/courses/106105165" }],
+    "verified": false,
+    "last_checked": "2026-12-06"
+  },
+  {
+    "id": "verification",
+    "title": "Design Verification",
+    "what_the_job_is": "Prove the chip design works before it's manufactured, using testbenches, assertions and coverage.",
+    "core_skills": ["SystemVerilog", "OOP", "Constrained-random testing", "Assertions (SVA)", "Coverage", "UVM"],
+    "free_resources": [
+      { "title": "EDA Playground", "url": "https://www.edaplayground.com" }
+    ],
+    "government_programmes": ["c2s", "chipin"],
+    "first_steps": [
+      "Learn Verilog first (see RTL Design)",
+      "Learn SystemVerilog classes and randomization",
+      "Write assertions for a FIFO",
+      "Build a small UVM testbench for a simple design",
+      "Share your testbench and coverage results on GitHub"
+    ],
+    "sources": [{ "title": "EDA Playground", "url": "https://www.edaplayground.com" }],
+    "verified": false,
+    "last_checked": "2026-12-06"
+  },
+  {
+    "id": "physical-design",
+    "title": "Physical Design",
+    "what_the_job_is": "Turn the synthesized netlist into a real chip layout: floorplan, placement, clock tree, routing, timing closure.",
+    "core_skills": ["CMOS basics", "Static timing analysis", "Floorplanning", "Placement and routing", "TCL scripting"],
+    "free_resources": [
+      { "title": "OpenROAD / OpenLane (open-source RTL-to-GDS flow)", "url": "https://github.com/The-OpenROAD-Project/OpenROAD" },
+      { "title": "Tiny Tapeout", "url": "https://tinytapeout.com" }
+    ],
+    "government_programmes": ["c2s", "chipin"],
+    "first_steps": [
+      "Learn STA fundamentals (setup, hold, slack)",
+      "Run a small design through OpenLane to GDSII",
+      "Read and fix timing violations",
+      "Learn basic TCL",
+      "Submit a design to Tiny Tapeout"
+    ],
+    "sources": [{ "title": "Tiny Tapeout", "url": "https://tinytapeout.com" }],
+    "verified": false,
+    "last_checked": "2026-12-06"
+  },
+  {
+    "id": "packaging-osat",
+    "title": "Packaging and Test (OSAT / ATMP)",
+    "what_the_job_is": "Assemble, package and test chips after fabrication. This is where most new Indian manufacturing jobs are.",
+    "core_skills": ["Semiconductor packaging basics", "Reliability and testing", "Process engineering", "Quality / yield analysis"],
+    "free_resources": [],
+    "government_programmes": ["semicon-1", "semicon-2"],
+    "first_steps": [
+      "Learn the basics of how chips are packaged and tested",
+      "Follow the OSAT units on the SiliconSetu map",
+      "Look for internships at OSAT units near you",
+      "Learn basic statistics for yield analysis",
+      "TODO: add free resources"
+    ],
+    "sources": [{ "title": "India Semiconductor Mission", "url": "https://ism.gov.in/" }],
+    "verified": false,
+    "last_checked": "2026-12-06"
+  }
+]

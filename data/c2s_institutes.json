@@ -1,0 +1,575 @@
+{
+  "source": {
+    "title": "C2S: list of organisations under the C2S programme",
+    "url": "https://www.c2s.gov.in/ListofOrganizations.jsp"
+  },
+  "last_checked": "2026-12-06",
+  "note": "The public list has 113 organisations; the programme reports more than 300 institutions. Not listed does not mean not enrolled.",
+  "organisations": [
+    {
+      "name": "University of Hyderabad",
+      "state": "Telangana",
+      "kind": "institution"
+    },
+    {
+      "name": "International Institute of Information Technology Hyderabad",
+      "state": "Telangana",
+      "kind": "institution"
+    },
+    {
+      "name": "University College of Engineering Osmania University, Hyderabad",
+      "state": "Telangana",
+      "kind": "institution"
+    },
+    {
+      "name": "Chaitanya Bharathi Institute of Technology, Hyderabad",
+      "state": "Telangana",
+      "kind": "institution"
+    },
+    {
+      "name": "Indian Institute of Technology Hyderabad",
+      "state": "Telangana",
+      "kind": "institution"
+    },
+    {
+      "name": "National Institute of Technology Warangal",
+      "state": "Telangana",
+      "kind": "institution"
+    },
+    {
+      "name": "JNTUH University College of Engineering Hyderabad",
+      "state": "Telangana",
+      "kind": "institution"
+    },
+    {
+      "name": "College of Engineering Trivandrum, Thiruvananthapuram",
+      "state": "Kerala",
+      "kind": "institution"
+    },
+    {
+      "name": "Cochin University of Science and Technology, Kochi",
+      "state": "Kerala",
+      "kind": "institution"
+    },
+    {
+      "name": "Rajagiri School of Engineering and Technology, Kochi",
+      "state": "Kerala",
+      "kind": "institution"
+    },
+    {
+      "name": "National Institute of Technology Calicut",
+      "state": "Kerala",
+      "kind": "institution"
+    },
+    {
+      "name": "Indian Institute of Technology Palakkad",
+      "state": "Kerala",
+      "kind": "institution"
+    },
+    {
+      "name": "Model Engineering College, Thrikkakara, Kochi",
+      "state": "Kerala",
+      "kind": "institution"
+    },
+    {
+      "name": "Digital University Kerala, Thiruvananthapuram",
+      "state": "Kerala",
+      "kind": "institution"
+    },
+    {
+      "name": "M/s Silizium Circuits Pvt. Ltd",
+      "state": "Kerala",
+      "kind": "company"
+    },
+    {
+      "name": "M/s Netrasemi Pvt. Ltd",
+      "state": "Kerala",
+      "kind": "company"
+    },
+    {
+      "name": "National Institute of Technology Jalandhar",
+      "state": "Punjab",
+      "kind": "institution"
+    },
+    {
+      "name": "Centre for Development of Advanced Computing Mohali",
+      "state": "Punjab",
+      "kind": "institution"
+    },
+    {
+      "name": "Sant Longowal Institute of Engineering & Technology, Sangrur",
+      "state": "Punjab",
+      "kind": "institution"
+    },
+    {
+      "name": "Indian Institute of Technology Ropar",
+      "state": "Punjab",
+      "kind": "institution"
+    },
+    {
+      "name": "Dr. Mahalingam College of Engineering and Technology, Coimbatore",
+      "state": "Tamil Nadu",
+      "kind": "institution"
+    },
+    {
+      "name": "SNS College of Technology, Coimbatore",
+      "state": "Tamil Nadu",
+      "kind": "institution"
+    },
+    {
+      "name": "National Institute of Technology Tiruchirappalli",
+      "state": "Tamil Nadu",
+      "kind": "institution"
+    },
+    {
+      "name": "Indian Institute of Information Technology Tiruchirappalli",
+      "state": "Tamil Nadu",
+      "kind": "institution"
+    },
+    {
+      "name": "Anna University Regional Campus Coimbatore",
+      "state": "Tamil Nadu",
+      "kind": "institution"
+    },
+    {
+      "name": "Mohamed Sathak Engineering College, Ramanathapuram",
+      "state": "Tamil Nadu",
+      "kind": "institution"
+    },
+    {
+      "name": "Karunya Institute of Technology and Sciences, Coimbatore",
+      "state": "Tamil Nadu",
+      "kind": "institution"
+    },
+    {
+      "name": "St. Xaviers Catholic College of Engineering, Kanya Kumari",
+      "state": "Tamil Nadu",
+      "kind": "institution"
+    },
+    {
+      "name": "College of Engineering Guindy, Anna University, Chennai",
+      "state": "Tamil Nadu",
+      "kind": "institution"
+    },
+    {
+      "name": "Indian Institute of Information Technology Design and Manufacturing, Kancheepuram",
+      "state": "Tamil Nadu",
+      "kind": "institution"
+    },
+    {
+      "name": "M/s Aries Biomed Technology Pvt. Ltd",
+      "state": "Tamil Nadu",
+      "kind": "company"
+    },
+    {
+      "name": "M/s InCore Semiconductors Pvt. Ltd",
+      "state": "Tamil Nadu",
+      "kind": "company"
+    },
+    {
+      "name": "Parala Maharaja Engineering College, Berhampur",
+      "state": "Odisha",
+      "kind": "institution"
+    },
+    {
+      "name": "National Institute of Technology Rourkela",
+      "state": "Odisha",
+      "kind": "institution"
+    },
+    {
+      "name": "Indian Institute of Technology Bhubaneswar",
+      "state": "Odisha",
+      "kind": "institution"
+    },
+    {
+      "name": "International Institute of Information Technology Bhubaneswar",
+      "state": "Odisha",
+      "kind": "institution"
+    },
+    {
+      "name": "Maulana Abul Kalam Azad University of Technology West Bengal",
+      "state": "West Bengal",
+      "kind": "institution"
+    },
+    {
+      "name": "Indian Institute of Engineering Science and Technology Shibpur",
+      "state": "West Bengal",
+      "kind": "institution"
+    },
+    {
+      "name": "National Institute of Technology Durgapur",
+      "state": "West Bengal",
+      "kind": "institution"
+    },
+    {
+      "name": "Indian Institute of Information Technology Kalyani",
+      "state": "West Bengal",
+      "kind": "institution"
+    },
+    {
+      "name": "University of Calcutta",
+      "state": "West Bengal",
+      "kind": "institution"
+    },
+    {
+      "name": "Indian Institute of Technology Kanpur",
+      "state": "Uttar Pradesh",
+      "kind": "institution"
+    },
+    {
+      "name": "Centre for Development of Advanced Computing (CDAC) Noida",
+      "state": "Uttar Pradesh",
+      "kind": "institution"
+    },
+    {
+      "name": "Aligarh Muslim University",
+      "state": "Uttar Pradesh",
+      "kind": "institution"
+    },
+    {
+      "name": "Indian Institute of Information Technology Allahabad",
+      "state": "Uttar Pradesh",
+      "kind": "institution"
+    },
+    {
+      "name": "Motilal Nehuru National Institute of Technology Allahabad",
+      "state": "Uttar Pradesh",
+      "kind": "institution"
+    },
+    {
+      "name": "Madan Mohan Malaviya University of Technology, Gorakhpur",
+      "state": "Uttar Pradesh",
+      "kind": "institution"
+    },
+    {
+      "name": "National Institute of Technology Goa",
+      "state": "Goa",
+      "kind": "institution"
+    },
+    {
+      "name": "Indian Institute of Technology Gandhinagar",
+      "state": "Gujarat",
+      "kind": "institution"
+    },
+    {
+      "name": "Sardar Vallabhbhai National Institute of Technology, Surat",
+      "state": "Gujarat",
+      "kind": "institution"
+    },
+    {
+      "name": "Dhirubhai Ambani Institute of Information and Communication Technology, Gandhinagar",
+      "state": "Gujarat",
+      "kind": "institution"
+    },
+    {
+      "name": "Institute of Technology, Nirma University, Ahmedabad",
+      "state": "Gujarat",
+      "kind": "institution"
+    },
+    {
+      "name": "Indian Institute of Science Bangalore",
+      "state": "Karnataka",
+      "kind": "institution"
+    },
+    {
+      "name": "Cambridge Institute of Technology, Bengaluru",
+      "state": "Karnataka",
+      "kind": "institution"
+    },
+    {
+      "name": "BMS College of Engineering, Bengaluru",
+      "state": "Karnataka",
+      "kind": "institution"
+    },
+    {
+      "name": "REVA University, Bengaluru",
+      "state": "Karnataka",
+      "kind": "institution"
+    },
+    {
+      "name": "PES University, Bengaluru",
+      "state": "Karnataka",
+      "kind": "institution"
+    },
+    {
+      "name": "KLE Technological University, Hubballi",
+      "state": "Karnataka",
+      "kind": "institution"
+    },
+    {
+      "name": "International Institute of Information Technology Bangalore",
+      "state": "Karnataka",
+      "kind": "institution"
+    },
+    {
+      "name": "Entra Innovations Dharwad",
+      "state": "Karnataka",
+      "kind": "institution"
+    },
+    {
+      "name": "Indian Institute of Technology Dharwad",
+      "state": "Karnataka",
+      "kind": "institution"
+    },
+    {
+      "name": "M/s Morphing Machines Pvt. Ltd",
+      "state": "Karnataka",
+      "kind": "company"
+    },
+    {
+      "name": "M/s TSilicon Design Pvt. Ltd",
+      "state": "Karnataka",
+      "kind": "company"
+    },
+    {
+      "name": "M/s Chipspirit Technologies Pvt. Ltd",
+      "state": "Karnataka",
+      "kind": "company"
+    },
+    {
+      "name": "M/s Sandlogic Technologies Pvt. Ltd",
+      "state": "Karnataka",
+      "kind": "company"
+    },
+    {
+      "name": "M/s IntSemi Technologies Pvt. Ltd",
+      "state": "Karnataka",
+      "kind": "company"
+    },
+    {
+      "name": "M/s Semi-Ksha Semiconductor India Pvt. Ltd.",
+      "state": "Karnataka",
+      "kind": "company"
+    },
+    {
+      "name": "Indian Institute of Technology Indore",
+      "state": "Madhya Pradesh",
+      "kind": "institution"
+    },
+    {
+      "name": "Shri G.S.Institute of Technology and Science Indore",
+      "state": "Madhya Pradesh",
+      "kind": "institution"
+    },
+    {
+      "name": "Atal Bihari Vajpayee-Indian Institute of Information Technology and Management (ABV-IIITM) Gwalior",
+      "state": "Madhya Pradesh",
+      "kind": "institution"
+    },
+    {
+      "name": "Devi Ahilya Vishwavidyalaya Indore",
+      "state": "Madhya Pradesh",
+      "kind": "institution"
+    },
+    {
+      "name": "National Institute of Technology Raipur",
+      "state": "Chhattisgarh",
+      "kind": "institution"
+    },
+    {
+      "name": "Indian Institute of Technology Bhilai",
+      "state": "Chhattisgarh",
+      "kind": "institution"
+    },
+    {
+      "name": "Indian Institute of Technology Mandi",
+      "state": "Himachal Pradesh",
+      "kind": "institution"
+    },
+    {
+      "name": "National Institute of Technology Hamirpur",
+      "state": "Himachal Pradesh",
+      "kind": "institution"
+    },
+    {
+      "name": "Indian Institute of Technology Patna",
+      "state": "Bihar",
+      "kind": "institution"
+    },
+    {
+      "name": "National Institute of Technology Patna",
+      "state": "Bihar",
+      "kind": "institution"
+    },
+    {
+      "name": "Indian Institute of Information Technology Bhagalpur",
+      "state": "Bihar",
+      "kind": "institution"
+    },
+    {
+      "name": "Indian Institute of Technology Bombay",
+      "state": "Maharashtra",
+      "kind": "institution"
+    },
+    {
+      "name": "V. E. S. Institute of Technology, Mumbai",
+      "state": "Maharashtra",
+      "kind": "institution"
+    },
+    {
+      "name": "National Institute of Electronics & Information Technology Aurangabad",
+      "state": "Maharashtra",
+      "kind": "institution"
+    },
+    {
+      "name": "Cummins College of Engineering for Women, Pune",
+      "state": "Maharashtra",
+      "kind": "institution"
+    },
+    {
+      "name": "Indian Institute of Information Technology Pune",
+      "state": "Maharashtra",
+      "kind": "institution"
+    },
+    {
+      "name": "M/s Panache Digilife Limited",
+      "state": "Maharashtra",
+      "kind": "company"
+    },
+    {
+      "name": "National Institute of Technology Jamshedpur",
+      "state": "Jharkhand",
+      "kind": "institution"
+    },
+    {
+      "name": "Indian Institute of Technology (Indian School of Mines) Dhanbad",
+      "state": "Jharkhand",
+      "kind": "institution"
+    },
+    {
+      "name": "Indian Institute of Technology Roorkee",
+      "state": "Uttarakhand",
+      "kind": "institution"
+    },
+    {
+      "name": "National Institute of Technology Uttarakhand",
+      "state": "Uttarakhand",
+      "kind": "institution"
+    },
+    {
+      "name": "Malaviya National Institute of Technology Jaipur",
+      "state": "Rajasthan",
+      "kind": "institution"
+    },
+    {
+      "name": "Kurukshetra University",
+      "state": "Haryana",
+      "kind": "institution"
+    },
+    {
+      "name": "Indian Institute of Technology Tirupati",
+      "state": "Andhra Pradesh",
+      "kind": "institution"
+    },
+    {
+      "name": "Indian Institute of Information Technology Design and Manufacturing Kurnool",
+      "state": "Andhra Pradesh",
+      "kind": "institution"
+    },
+    {
+      "name": "National Institute of Technology Andhra Pradesh",
+      "state": "Andhra Pradesh",
+      "kind": "institution"
+    },
+    {
+      "name": "Shri Vishnu Engineering College for Women, Bhimavaram",
+      "state": "Andhra Pradesh",
+      "kind": "institution"
+    },
+    {
+      "name": "National Institute of Technology Silchar",
+      "state": "Assam",
+      "kind": "institution"
+    },
+    {
+      "name": "National Institute of Technology Mizoram",
+      "state": "Mizoram",
+      "kind": "institution"
+    },
+    {
+      "name": "National Institute of Technology Manipur",
+      "state": "Manipur",
+      "kind": "institution"
+    },
+    {
+      "name": "National Institute of Technology Nagaland",
+      "state": "Nagaland",
+      "kind": "institution"
+    },
+    {
+      "name": "National Institute of Technology Agartala",
+      "state": "Tripura",
+      "kind": "institution"
+    },
+    {
+      "name": "National Institute of Technology Sikkim",
+      "state": "Sikkim",
+      "kind": "institution"
+    },
+    {
+      "name": "National Institute of Technology Arunachal Pradesh",
+      "state": "Arunachal Pradesh",
+      "kind": "institution"
+    },
+    {
+      "name": "North Eastern Hill University, Shillong",
+      "state": "Meghalaya",
+      "kind": "institution"
+    },
+    {
+      "name": "National Institute of Technology Meghalaya",
+      "state": "Meghalaya",
+      "kind": "institution"
+    },
+    {
+      "name": "Indian Institute of Technology Delhi",
+      "state": "Delhi",
+      "kind": "institution"
+    },
+    {
+      "name": "National Institute of Technology Delhi",
+      "state": "Delhi",
+      "kind": "institution"
+    },
+    {
+      "name": "Indraprastha Institute of Information Technology Delhi",
+      "state": "Delhi",
+      "kind": "institution"
+    },
+    {
+      "name": "M/s DV2JS Innovation LLP",
+      "state": "Delhi",
+      "kind": "company"
+    },
+    {
+      "name": "Indian Institute of Technology Jammu",
+      "state": "Jammu & Kashmir",
+      "kind": "institution"
+    },
+    {
+      "name": "National Institute of Technical Teachers Training and Research Chandigarh",
+      "state": "Chandigarh",
+      "kind": "institution"
+    },
+    {
+      "name": "University Institute of Engineering and Technology, Panjab University, Chandigarh",
+      "state": "Chandigarh",
+      "kind": "institution"
+    },
+    {
+      "name": "Punjab Engineering College",
+      "state": "Chandigarh",
+      "kind": "institution"
+    },
+    {
+      "name": "National Institute of Technology Puducherry",
+      "state": "Puducherry",
+      "kind": "institution"
+    },
+    {
+      "name": "Puducherry Technological University",
+      "state": "Puducherry",
+      "kind": "institution"
+    }
+  ]
+}

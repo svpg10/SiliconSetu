@@ -1,0 +1,245 @@
+[
+  {
+    "id": "semicon-1",
+    "name": "Semicon India Programme (Semicon 1.0)",
+    "short_name": "Semicon 1.0",
+    "run_by": "MeitY / India Semiconductor Mission",
+    "for_whom": [
+      "large_company"
+    ],
+    "summary": "The original ₹76,000 crore programme to build chip and display manufacturing in India: fabs, display fabs, compound semiconductors, packaging, and chip design.",
+    "what_you_get": [
+      "Fiscal support for setting up silicon fabs and display fabs",
+      "Support for compound semiconductor, silicon photonics, sensor fabs and ATMP/OSAT units",
+      "Design Linked Incentive (DLI) for chip design (see the DLI card)"
+    ],
+    "how_to_apply": "Large manufacturing proposals apply to ISM. Check ism.gov.in for open calls.",
+    "official_url": "https://ism.gov.in/",
+    "status": "unknown",
+    "sources": [
+      {
+        "title": "India Semiconductor Mission",
+        "url": "https://ism.gov.in/"
+      },
+      {
+        "title": "PIB, Cabinet approves three more semiconductor units (also notes Micron's June 2023 approval)",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2010132",
+        "date": "2024-02-29"
+      },
+      {
+        "title": "ISM: Semicon 1.0 gazette notifications",
+        "url": "https://www.ism.gov.in/notifications/gazette-notification/semicon1"
+      }
+    ],
+    "verified": true,
+    "last_checked": "2026-12-06",
+    "watch_out": []
+  },
+  {
+    "id": "semicon-2",
+    "name": "Semicon 2.0",
+    "short_name": "Semicon 2.0",
+    "run_by": "MeitY / India Semiconductor Mission",
+    "for_whom": [
+      "large_company",
+      "startup",
+      "msme",
+      "academic_institute",
+      "researcher"
+    ],
+    "summary": "The second phase of the India Semiconductor Mission, approved by the Cabinet on 15 July 2026 with ₹1,27,500 crore across six pillars: design, machines and materials, fabs, packaging (ATMP/OSAT), R&D and talent.",
+    "what_you_get": [
+      "Pillar 1: Design and IP support",
+      "Pillar 2: Machines and materials",
+      "Pillar 3: Silicon, compound and display fabs",
+      "Pillar 4: ATMP / OSAT packaging units",
+      "Pillar 5: R&D",
+      "Pillar 6: Talent"
+    ],
+    "how_to_apply": "Pillars 2, 3 and 4 take applications on the ISM portal (portal.ism.gov.in) since 6 November 2026, for three years from the guidelines of 16 September 2026. The design, R&D and talent pillars were notified on 31 August 2026 but have no guidelines or portal yet.",
+    "official_url": "https://ism.gov.in/schemes/semicon2.0/",
+    "status": "open",
+    "sources": [
+      {
+        "title": "India Semiconductor Mission: Semicon 2.0",
+        "url": "https://ism.gov.in/schemes/semicon2.0/"
+      },
+      {
+        "title": "India Semiconductor Mission: news and timeline (page updated 2 Dec 2026)",
+        "url": "https://ism.gov.in/",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "ThePrint: Govt notifies Semicon 2.0 and its eligibility terms",
+        "url": "https://theprint.in/economy/govt-notifies-rs-1-27-lakh-crore-semicon-2-0-outlines-eligibility-sweeteners-for-full-chip-ecosystem/3029887/",
+        "date": "2026-08-31"
+      },
+      {
+        "title": "PMO: Cabinet approves Semicon 2.0",
+        "url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-semicon-2-0-government-delivers-on-its-commitment-for-a-long-term-policy-support-to-semiconductors-in-india/",
+        "date": "2026-07-15"
+      },
+      {
+        "title": "ISM: Semicon 2.0 gazette notification",
+        "url": "https://www.ism.gov.in/notifications/gazette-notification/semicon2",
+        "date": "2026-08-31"
+      },
+      {
+        "title": "ISM: Semicon 2.0 guidelines for pillars 2, 3 and 4",
+        "url": "https://www.ism.gov.in/notifications/guidelines",
+        "date": "2026-09-16"
+      },
+      {
+        "title": "PIB, Semicon 2.0 web application portal launched for pillars 2, 3 and 4",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2333716",
+        "date": "2026-11-06"
+      },
+      {
+        "title": "PIB, Semicon 2.0: the six pillars",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2311630",
+        "date": "2026-09-17"
+      }
+    ],
+    "verified": true,
+    "last_checked": "2026-12-06",
+    "watch_out": [
+      "No closing date is printed for the open pillars. Three years from the guidelines would be around September 2029; that is our reading, not an official date.",
+      "The budget split between pillars has not been published.",
+      "Design-pillar terms reported in the news (9% of net sales, ₹30 crore per application, ₹120 crore per company) have not been checked against the official notification."
+    ]
+  },
+  {
+    "id": "dli",
+    "name": "Design Linked Incentive (DLI) Scheme",
+    "short_name": "DLI",
+    "run_by": "MeitY, implemented by C-DAC",
+    "for_whom": [
+      "startup",
+      "msme"
+    ],
+    "summary": "Financial support and design infrastructure for Indian startups and MSMEs designing chips, chipsets, SoCs and semiconductor IP.",
+    "what_you_get": [
+      "Product design-linked incentive: up to 50% of eligible design expenditure, capped at ₹15 crore per application",
+      "Deployment-linked incentive: 6% falling to 4% of net sales over 5 years, capped at ₹30 crore per application",
+      "Access to EDA tools, IP and prototyping through the ChipIN centre (Design Infrastructure Support)"
+    ],
+    "how_to_apply": "Register on the DLI portal (chips-dli.gov.in), run by C-DAC. As of December 2026 the portal invites applications for Design Infrastructure Support; it does not say whether new product-design applications are being accepted.",
+    "official_url": "https://www.chips-dli.gov.in/DLI/HomePage",
+    "status": "open",
+    "sources": [
+      {
+        "title": "DLI scheme portal (C-DAC)",
+        "url": "https://www.chips-dli.gov.in/DLI/HomePage"
+      },
+      {
+        "title": "PIB press release PRID 2211220 (DLI incentive rates)",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2211220"
+      },
+      {
+        "title": "Lok Sabha answer AU479 annex: 24 companies with DLI support, 105 with EDA support",
+        "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU479_aSu6Tz.pdf"
+      },
+      {
+        "title": "PIB, Semicon India Programme: details of approved projects (Lok Sabha answer)",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247814",
+        "date": "2026-04-01"
+      }
+    ],
+    "verified": true,
+    "last_checked": "2026-12-06",
+    "watch_out": [
+      "You must stay a domestic company (more than 50% owned by resident Indians) for three years after claiming incentives, which matters if you plan to raise from foreign investors.",
+      "The portal's application-window text still reads 'initially three (3) years from 01-01-2022'.",
+      "24 chip-design projects have DLI support, per PIB (April 2026)."
+    ]
+  },
+  {
+    "id": "c2s",
+    "name": "Chips to Startup (C2S) Programme",
+    "short_name": "C2S",
+    "run_by": "MeitY",
+    "for_whom": [
+      "student",
+      "academic_institute",
+      "researcher",
+      "startup"
+    ],
+    "summary": "A talent programme that trains students and researchers in chip design through participating academic institutes, with access to tools and fabrication.",
+    "what_you_get": [
+      "Chip design training through participating institutes",
+      "Access to EDA tools and prototyping support",
+      "Aims to train 85,000 industry-ready engineers over 5 years"
+    ],
+    "how_to_apply": "Through a participating institute: check whether your college is listed (SiliconSetu has a searchable version of the official list), then ask your department. Institutions apply through the eligibility page on c2s.gov.in.",
+    "official_url": "https://www.c2s.gov.in/",
+    "status": "unknown",
+    "sources": [
+      {
+        "title": "Chips to Startup (C2S) programme",
+        "url": "https://www.c2s.gov.in/"
+      },
+      {
+        "title": "C2S: list of 113 organisations",
+        "url": "https://www.c2s.gov.in/ListofOrganizations.jsp"
+      },
+      {
+        "title": "PIB backgrounder on C2S (Jan 2026)",
+        "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc2026118760301.pdf",
+        "date": "2026-01"
+      },
+      {
+        "title": "C2S: eligibility",
+        "url": "https://www.c2s.gov.in/eligibility.jsp"
+      },
+      {
+        "title": "C2S: ChipIN Centre",
+        "url": "https://www.c2s.gov.in/chipin.jsp"
+      }
+    ],
+    "verified": true,
+    "last_checked": "2026-12-06",
+    "watch_out": [
+      "The public list has 113 organisations, but the programme reports more than 300 institutions. If your college is not listed, it may still be enrolled: ask your department."
+    ]
+  },
+  {
+    "id": "chipin",
+    "name": "ChipIN Centre",
+    "short_name": "ChipIN",
+    "run_by": "C-DAC",
+    "for_whom": [
+      "startup",
+      "msme",
+      "academic_institute",
+      "student"
+    ],
+    "summary": "A national centre that gives startups, MSMEs and institutes access to industry-standard EDA tools and design infrastructure.",
+    "what_you_get": [
+      "Free industry EDA tools from 8 companies, given to 315 universities; usage passed 200 lakh hours (PIB, April 2026)",
+      "211 chips taped out by 75 institutions: 149 at SCL Mohali (180 nm) and 62 at overseas foundries (PIB, April 2026)",
+      "A shared EDA grid for startups: 54 lakh hours used by 95 startups by 2 January 2026"
+    ],
+    "how_to_apply": "Institutes go through the ChipIN portal (chipin.cdacb.in) or the C2S ChipIN page (c2s.gov.in/chipin.jsp). Startups and MSMEs request EDA tools on the DLI portal (chips-dli.gov.in/DLI/EDANew).",
+    "official_url": "https://chipin.cdacb.in/",
+    "status": "unknown",
+    "sources": [
+      {
+        "title": "C2S: ChipIN Centre",
+        "url": "https://www.c2s.gov.in/chipin.jsp"
+      },
+      {
+        "title": "PIB, Semicon India Programme: details of approved projects (Lok Sabha answer)",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247814",
+        "date": "2026-04-01"
+      },
+      {
+        "title": "PIB, Design Linked Incentive Scheme backgrounder",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2211220",
+        "date": "2026-01-04"
+      }
+    ],
+    "verified": true,
+    "last_checked": "2026-12-06",
+    "watch_out": []
+  }
+]

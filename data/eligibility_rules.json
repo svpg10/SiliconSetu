@@ -1,0 +1,114 @@
+{
+  "questions": [
+    {
+      "id": "who",
+      "text": "Who are you?",
+      "type": "single",
+      "options": [
+        { "value": "student", "label": "Student" },
+        { "value": "researcher", "label": "Researcher / faculty" },
+        { "value": "startup", "label": "Startup (DPIIT-recognised or planning to be)" },
+        { "value": "msme", "label": "MSME" },
+        { "value": "large_company", "label": "Large company" }
+      ]
+    },
+    {
+      "id": "indian_entity",
+      "text": "Is your company registered in India?",
+      "type": "boolean"
+    },
+    {
+      "id": "domain",
+      "text": "What are you working on?",
+      "type": "multi",
+      "options": [
+        { "value": "chip_design", "label": "Chip / SoC / IP design" },
+        { "value": "fab", "label": "Wafer fabrication" },
+        { "value": "packaging", "label": "Packaging / assembly / test (OSAT, ATMP)" },
+        { "value": "display", "label": "Display manufacturing" },
+        { "value": "equipment", "label": "Equipment or materials" },
+        { "value": "learning", "label": "Learning chip design" }
+      ]
+    },
+    {
+      "id": "stage",
+      "text": "What stage are you at?",
+      "type": "single",
+      "options": [
+        { "value": "idea", "label": "Idea" },
+        { "value": "prototype", "label": "Prototype / early design" },
+        { "value": "product", "label": "Product / selling" }
+      ]
+    },
+    {
+      "id": "need",
+      "text": "What do you need most?",
+      "type": "multi",
+      "options": [
+        { "value": "money", "label": "Funding / incentives" },
+        { "value": "tools", "label": "EDA tools" },
+        { "value": "training", "label": "Training" },
+        { "value": "fab_access", "label": "Fabrication / prototyping access" }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "scheme_id": "dli",
+      "must": [
+        { "question": "who", "in": ["startup", "msme"] },
+        { "question": "indian_entity", "in": ["true"] },
+        { "question": "domain", "in": ["chip_design"] }
+      ],
+      "boost": [
+        { "question": "need", "in": ["money"], "reason": "DLI gives financial incentives for chip design" },
+        { "question": "need", "in": ["tools"], "reason": "DLI comes with design infrastructure support" },
+        { "question": "stage", "in": ["prototype", "product"], "reason": "You already have a design in progress" }
+      ],
+      "not_for_you_reason": "DLI is for Indian startups and MSMEs designing chips or semiconductor IP."
+    },
+    {
+      "scheme_id": "chipin",
+      "must": [
+        { "question": "who", "in": ["startup", "msme", "researcher", "student"] }
+      ],
+      "boost": [
+        { "question": "need", "in": ["tools"], "reason": "ChipIN gives access to industry-standard EDA tools" },
+        { "question": "domain", "in": ["chip_design", "learning"], "reason": "You work on chip design" }
+      ],
+      "not_for_you_reason": "ChipIN is aimed at startups, MSMEs and academic institutes needing EDA tools."
+    },
+    {
+      "scheme_id": "c2s",
+      "must": [
+        { "question": "who", "in": ["student", "researcher", "startup"] }
+      ],
+      "boost": [
+        { "question": "need", "in": ["training", "fab_access"], "reason": "C2S trains people in chip design and supports prototyping" },
+        { "question": "domain", "in": ["learning", "chip_design"], "reason": "You're learning or doing chip design" }
+      ],
+      "not_for_you_reason": "C2S runs through participating academic institutes for students and researchers."
+    },
+    {
+      "scheme_id": "semicon-1",
+      "must": [
+        { "question": "who", "in": ["large_company"] },
+        { "question": "domain", "in": ["fab", "packaging", "display"] }
+      ],
+      "boost": [
+        { "question": "need", "in": ["money"], "reason": "Semicon 1.0 gives fiscal support for manufacturing units" }
+      ],
+      "not_for_you_reason": "Semicon 1.0 manufacturing support is for large investments in fabs, display fabs and packaging units."
+    },
+    {
+      "scheme_id": "semicon-2",
+      "must": [],
+      "boost": [
+        { "question": "domain", "in": ["equipment"], "reason": "Semicon 2.0 adds a focus on machines and materials" },
+        { "question": "domain", "in": ["chip_design"], "reason": "Semicon 2.0 includes design and IP" },
+        { "question": "who", "in": ["researcher"], "reason": "Semicon 2.0 includes R&D and talent" }
+      ],
+      "not_for_you_reason": "Detailed Semicon 2.0 guidelines may not be out yet. Watch ism.gov.in."
+    }
+  ]
+}

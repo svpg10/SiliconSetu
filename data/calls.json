@@ -1,0 +1,186 @@
+[
+  {
+    "id": "semicon2-pillars-2-4",
+    "title": "Semicon 2.0: machines and materials, fabs, and ATMP/OSAT (pillars 2–4)",
+    "scheme_id": "semicon-2",
+    "run_by": "MeitY / India Semiconductor Mission",
+    "for_whom": [
+      "large_company",
+      "msme"
+    ],
+    "status": "open",
+    "opens": "2026-11-06",
+    "closes": null,
+    "window_note": "Applications opened on the ISM portal on 6 November 2026 and stay open for three years from the guidelines of 16 September 2026. No closing date is printed; that would be around September 2029 (our reading, not an official date).",
+    "apply_url": "https://portal.ism.gov.in/submit-application",
+    "sources": [
+      {
+        "title": "India Semiconductor Mission: Semicon 2.0",
+        "url": "https://ism.gov.in/schemes/semicon2.0/"
+      },
+      {
+        "title": "India Semiconductor Mission: news and timeline (page updated 2 Dec 2026)",
+        "url": "https://ism.gov.in/",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "PIB, Semicon 2.0 web application portal launched for pillars 2, 3 and 4",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2333716",
+        "date": "2026-11-06"
+      },
+      {
+        "title": "ISM: Semicon 2.0 guidelines for pillars 2, 3 and 4",
+        "url": "https://www.ism.gov.in/notifications/guidelines",
+        "date": "2026-09-16"
+      }
+    ],
+    "verified": true,
+    "last_checked": "2026-12-06"
+  },
+  {
+    "id": "semicon2-design-rd-talent",
+    "title": "Semicon 2.0: design, R&D and talent pillars",
+    "scheme_id": "semicon-2",
+    "run_by": "MeitY / India Semiconductor Mission",
+    "for_whom": [
+      "startup",
+      "msme",
+      "academic_institute",
+      "researcher"
+    ],
+    "status": "upcoming",
+    "opens": null,
+    "closes": null,
+    "window_note": "Notified on 31 Aug 2026, but there are no guidelines or application portal yet.",
+    "apply_url": "https://ism.gov.in/schemes/semicon2.0/",
+    "sources": [
+      {
+        "title": "India Semiconductor Mission: Semicon 2.0",
+        "url": "https://ism.gov.in/schemes/semicon2.0/"
+      },
+      {
+        "title": "ISM: Semicon 2.0 gazette notification",
+        "url": "https://www.ism.gov.in/notifications/gazette-notification/semicon2",
+        "date": "2026-08-31"
+      },
+      {
+        "title": "ISM: Semicon 2.0 guidelines for pillars 2, 3 and 4",
+        "url": "https://www.ism.gov.in/notifications/guidelines",
+        "date": "2026-09-16"
+      }
+    ],
+    "verified": true,
+    "last_checked": "2026-12-06"
+  },
+  {
+    "id": "dli-design-infrastructure",
+    "title": "DLI: Design Infrastructure Support (EDA tools, IP, prototyping)",
+    "scheme_id": "dli",
+    "run_by": "MeitY, implemented by C-DAC",
+    "for_whom": [
+      "startup",
+      "msme"
+    ],
+    "status": "open",
+    "opens": null,
+    "closes": null,
+    "window_note": "The portal invites applications but states no deadline.",
+    "apply_url": "https://www.chips-dli.gov.in/DLI/EDANew",
+    "sources": [
+      {
+        "title": "DLI scheme portal (C-DAC)",
+        "url": "https://www.chips-dli.gov.in/DLI/HomePage"
+      }
+    ],
+    "verified": true,
+    "last_checked": "2026-12-06"
+  },
+  {
+    "id": "dli-product-deployment",
+    "title": "DLI: product design and deployment incentives",
+    "scheme_id": "dli",
+    "run_by": "MeitY, implemented by C-DAC",
+    "for_whom": [
+      "startup",
+      "msme"
+    ],
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "window_note": "The portal does not say whether new applications are accepted. Its window text still reads 'initially three (3) years from 01-01-2022'.",
+    "apply_url": "https://www.chips-dli.gov.in/DLI/HomePage",
+    "sources": [
+      {
+        "title": "DLI scheme portal (C-DAC)",
+        "url": "https://www.chips-dli.gov.in/DLI/HomePage"
+      }
+    ],
+    "verified": true,
+    "last_checked": "2026-12-06"
+  },
+  {
+    "id": "c2s-open-calls",
+    "title": "C2S calls: SiC HVDC modules consultation, Regional Support Centres, BLDC motor controller ASIC",
+    "scheme_id": "c2s",
+    "run_by": "MeitY",
+    "for_whom": [
+      "academic_institute",
+      "researcher",
+      "startup"
+    ],
+    "status": "closed",
+    "opens": null,
+    "closes": null,
+    "window_note": "All three have closed: Regional Support Centre proposals were due 23 July 2026, the BLDC motor controller call is marked closed, and the SiC HVDC consultation meeting was on 14 October 2026. Watch c2s.gov.in for new calls.",
+    "apply_url": "https://www.c2s.gov.in/",
+    "sources": [
+      {
+        "title": "Chips to Startup (C2S) programme",
+        "url": "https://www.c2s.gov.in/"
+      },
+      {
+        "title": "C2S: Regional Support Centres call",
+        "url": "https://www.c2s.gov.in/call_for_proposal_RSCs.jsp"
+      },
+      {
+        "title": "C2S: BLDC motor controller ASIC call",
+        "url": "https://www.c2s.gov.in/call_for_proposal.jsp"
+      },
+      {
+        "title": "C2S: SiC HVDC modules consultation",
+        "url": "https://www.c2s.gov.in/HVDC.jsp"
+      }
+    ],
+    "verified": true,
+    "last_checked": "2026-12-06"
+  },
+  {
+    "id": "nielit-smart-lab-courses",
+    "title": "NIELIT SMART Lab basic courses (free: VLSI, embedded, RISC-V, semiconductor packaging and more)",
+    "scheme_id": "c2s",
+    "run_by": "NIELIT Calicut, under C2S",
+    "for_whom": [
+      "student",
+      "researcher"
+    ],
+    "status": "open",
+    "opens": null,
+    "closes": null,
+    "window_note": "The next batch starts on 10 December 2026. Most beginner courses are free; the Zynq SoC and FPGA HLS courses cost ₹1,000, and the HLS course starts on 18 January 2027. No registration deadline is shown.",
+    "apply_url": "https://www.nielit.gov.in/blog/SMART-Lab-10907/CLT",
+    "sources": [
+      {
+        "title": "NIELIT Calicut: SMART Lab basic courses",
+        "url": "https://www.nielit.gov.in/blog/SMART-Lab-10907/CLT",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "NIELIT Calicut: SMART Lab courses",
+        "url": "https://www.nielit.gov.in/blog/SMART-LAB-Courses-3691/CLT",
+        "date": "2026-11-30"
+      }
+    ],
+    "verified": true,
+    "last_checked": "2026-12-06"
+  }
+]

@@ -1,0 +1,840 @@
+[
+  {
+    "id": "tata-psmc-dholera",
+    "company": "Tata Electronics",
+    "partners": [
+      "PSMC (Taiwan)"
+    ],
+    "type": "silicon_fab",
+    "technology": "India's first commercial silicon wafer fab",
+    "state": "Gujarat",
+    "city": "Dholera",
+    "lat": 22.25,
+    "lng": 72.19,
+    "investment_cr": 91526,
+    "approved_on": "2024-02-29",
+    "status": "under_construction",
+    "sources": [
+      {
+        "title": "India Semiconductor Mission: news and timeline (page updated 2 Dec 2026)",
+        "url": "https://ism.gov.in/",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "PIB press release PRID 2010132 (Cabinet approval of 3 projects)",
+        "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2010132",
+        "date": "2024-02-29"
+      },
+      {
+        "title": "PIB press release PRID 2247814 (project investment figures)",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247814"
+      },
+      {
+        "title": "TechTimes: India's first chip fab opens at 90nm",
+        "url": "https://www.techtimes.com/articles/320824/20260717/indias-first-chip-fab-opens-90nm-two-process-nodes-below-what-tata-promised.htm",
+        "date": "2026-07-17"
+      },
+      {
+        "title": "PIB, PM inaugurates SEMICON India 2026; CDIL and Suchi production lines inaugurated",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2311726",
+        "date": "2026-09-17"
+      }
+    ],
+    "verified": true,
+    "last_checked": "2026-12-06",
+    "history": [
+      {
+        "date": "2024-02-29",
+        "event": "Approved by the Union Cabinet",
+        "source": {
+          "title": "PIB press release PRID 2010132 (Cabinet approval of 3 projects)",
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2010132",
+          "date": "2024-02-29"
+        },
+        "status": "approved"
+      },
+      {
+        "date": "2025-09",
+        "event": "Financial support agreement signed with ISM",
+        "source": {
+          "title": "India Semiconductor Mission: news and timeline (page updated 2 Dec 2026)",
+          "url": "https://ism.gov.in/",
+          "date": "2026-12-02"
+        },
+        "status": "under_construction"
+      }
+    ],
+    "promises": [
+      {
+        "milestone": "First chips / commercial production",
+        "original": {
+          "says": "December 2026",
+          "said_on": "2024-03-14",
+          "source": {
+            "title": "DT Next: first chip from Dholera expected by December 2026",
+            "url": "https://www.pressreader.com/india/dt-next/20240314/282218015764413",
+            "date": "2024-03-14"
+          }
+        },
+        "latest": {
+          "says": "2028 (mainly 90 nm at the start)",
+          "said_on": "2026-07-17",
+          "source": {
+            "title": "TechTimes: India's first chip fab opens at 90nm",
+            "url": "https://www.techtimes.com/articles/320824/20260717/indias-first-chip-fab-opens-90nm-two-process-nodes-below-what-tata-promised.htm",
+            "date": "2026-07-17"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "micron-sanand",
+    "company": "Micron Technology",
+    "partners": [],
+    "type": "osat_atmp",
+    "technology": "Memory chip assembly, test, marking and packaging (ATMP)",
+    "state": "Gujarat",
+    "city": "Sanand",
+    "lat": 22.99,
+    "lng": 72.38,
+    "investment_cr": 22516,
+    "approved_on": "2023-06",
+    "status": "commercial_production",
+    "sources": [
+      {
+        "title": "India Semiconductor Mission: news and timeline (page updated 2 Dec 2026)",
+        "url": "https://ism.gov.in/",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "PIB press release PRID 2247814 (project investment figures)",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247814"
+      },
+      {
+        "title": "Entrepreneur India: Cabinet approves Micron unit",
+        "url": "https://india.entrepreneur.com/news-and-trends/union-cabinet-approves-new-semiconductor-unit-worth-inr/479264",
+        "date": "2023-06"
+      },
+      {
+        "title": "PIB, Cabinet approves three more semiconductor units (also notes Micron's June 2023 approval)",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2010132",
+        "date": "2024-02-29"
+      }
+    ],
+    "verified": true,
+    "last_checked": "2026-12-06",
+    "history": [
+      {
+        "date": "2023-06",
+        "event": "Approved by the Union Cabinet",
+        "source": {
+          "title": "PIB, Cabinet approves three more semiconductor units (also notes Micron's June 2023 approval)",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2010132",
+          "date": "2024-02-29"
+        },
+        "status": "approved"
+      },
+      {
+        "date": "2026-02",
+        "event": "Commercial production started",
+        "source": {
+          "title": "India Semiconductor Mission: news and timeline (page updated 2 Dec 2026)",
+          "url": "https://ism.gov.in/",
+          "date": "2026-12-02"
+        },
+        "status": "commercial_production"
+      }
+    ],
+    "promises": []
+  },
+  {
+    "id": "tata-jagiroad",
+    "company": "Tata Semiconductor Assembly and Test",
+    "partners": [],
+    "type": "osat_atmp",
+    "technology": "Chip assembly and test (OSAT)",
+    "state": "Assam",
+    "city": "Jagiroad",
+    "lat": 26.12,
+    "lng": 92.2,
+    "investment_cr": 27120,
+    "approved_on": "2024-02-29",
+    "status": "under_construction",
+    "sources": [
+      {
+        "title": "PIB press release PRID 2010132 (Cabinet approval of 3 projects)",
+        "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2010132",
+        "date": "2024-02-29"
+      },
+      {
+        "title": "PIB press release PRID 2247814 (project investment figures)",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247814"
+      },
+      {
+        "title": "Autocar Pro: Tata Electronics begins semiconductor pilot in Assam",
+        "url": "https://www.autocarpro.in/news/tata-electronics-begins-semiconductor-pilot-in-assam-automotive-modules-in-focus-135049",
+        "date": "2026-10"
+      },
+      {
+        "title": "PIB, PM inaugurates SEMICON India 2026; CDIL and Suchi production lines inaugurated",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2311726",
+        "date": "2026-09-17"
+      },
+      {
+        "title": "PIB, Construction of Tata's semiconductor unit in Assam commences",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2041162",
+        "date": "2024-08-03"
+      },
+      {
+        "title": "PIB, Tata Semiconductor Assembly and Test facility at Jagiroad",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2198056",
+        "date": "2025-12-03"
+      }
+    ],
+    "verified": true,
+    "last_checked": "2026-12-06",
+    "history": [
+      {
+        "date": "2024-02-29",
+        "event": "Approved by the Union Cabinet",
+        "source": {
+          "title": "PIB press release PRID 2010132 (Cabinet approval of 3 projects)",
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2010132",
+          "date": "2024-02-29"
+        },
+        "status": "approved"
+      },
+      {
+        "date": "2024-08-03",
+        "event": "Construction started",
+        "status": "under_construction",
+        "source": {
+          "title": "PIB, Construction of Tata's semiconductor unit in Assam commences",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2041162",
+          "date": "2024-08-03"
+        }
+      },
+      {
+        "date": "2026-10",
+        "event": "Reported by news, not yet confirmed officially: pilot production started in the first cleanroom",
+        "source": {
+          "title": "Autocar Pro: Tata Electronics begins semiconductor pilot in Assam",
+          "url": "https://www.autocarpro.in/news/tata-electronics-begins-semiconductor-pilot-in-assam-automotive-modules-in-focus-135049",
+          "date": "2026-10"
+        }
+      }
+    ],
+    "promises": [
+      {
+        "milestone": "Commercial production",
+        "original": {
+          "says": "December 2026 to early 2027",
+          "said_on": "2026-10",
+          "source": {
+            "title": "Autocar Pro: Tata Electronics begins semiconductor pilot in Assam",
+            "url": "https://www.autocarpro.in/news/tata-electronics-begins-semiconductor-pilot-in-assam-automotive-modules-in-focus-135049",
+            "date": "2026-10"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "cg-power-sanand",
+    "company": "CG Power and Industrial Solutions",
+    "partners": [
+      "Renesas Electronics",
+      "Stars Microelectronics"
+    ],
+    "type": "osat_atmp",
+    "technology": "OSAT facility",
+    "state": "Gujarat",
+    "city": "Sanand",
+    "lat": 22.99,
+    "lng": 72.4,
+    "investment_cr": 7584,
+    "approved_on": "2024-02-29",
+    "status": "commercial_production",
+    "sources": [
+      {
+        "title": "India Semiconductor Mission: news and timeline (page updated 2 Dec 2026)",
+        "url": "https://ism.gov.in/",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "PIB press release PRID 2010132 (Cabinet approval of 3 projects)",
+        "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2010132",
+        "date": "2024-02-29"
+      },
+      {
+        "title": "PIB press release PRID 2247814 (project investment figures)",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247814"
+      },
+      {
+        "title": "PIB, PM inaugurates SEMICON India 2026; CDIL and Suchi production lines inaugurated",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2311726",
+        "date": "2026-09-17"
+      }
+    ],
+    "verified": true,
+    "last_checked": "2026-12-06",
+    "history": [
+      {
+        "date": "2024-02-29",
+        "event": "Approved by the Union Cabinet",
+        "source": {
+          "title": "PIB press release PRID 2010132 (Cabinet approval of 3 projects)",
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2010132",
+          "date": "2024-02-29"
+        },
+        "status": "approved"
+      },
+      {
+        "date": "2025-03",
+        "event": "Financial support agreement signed with ISM",
+        "source": {
+          "title": "India Semiconductor Mission: news and timeline (page updated 2 Dec 2026)",
+          "url": "https://ism.gov.in/",
+          "date": "2026-12-02"
+        },
+        "status": "under_construction"
+      },
+      {
+        "date": "2026-07-04",
+        "event": "Facility inaugurated by the Prime Minister; ISM lists it among units in commercial production",
+        "source": {
+          "title": "India Semiconductor Mission: news and timeline (page updated 2 Dec 2026)",
+          "url": "https://ism.gov.in/",
+          "date": "2026-12-02"
+        },
+        "status": "commercial_production"
+      }
+    ],
+    "promises": []
+  },
+  {
+    "id": "kaynes-sanand",
+    "company": "Kaynes Semicon",
+    "partners": [],
+    "type": "osat_atmp",
+    "technology": "OSAT facility",
+    "state": "Gujarat",
+    "city": "Sanand",
+    "lat": 22.98,
+    "lng": 72.37,
+    "investment_cr": 3307,
+    "approved_on": "2024-09-02",
+    "status": "commercial_production",
+    "sources": [
+      {
+        "title": "India Semiconductor Mission: news and timeline (page updated 2 Dec 2026)",
+        "url": "https://ism.gov.in/",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "Business Standard: Cabinet approves Kaynes unit worth ₹3,307 crore",
+        "url": "https://business-standard.com/industry/news/cabinet-approves-kaynes-chip-assembly-packaging-unit-worth-rs-3-307-crore-124090200930_1.html",
+        "date": "2024-09-02"
+      },
+      {
+        "title": "PIB, Cabinet approves Kaynes Semicon unit in Sanand",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2050859",
+        "date": "2024-09-02"
+      },
+      {
+        "title": "PIB, Semicon India Programme: details of approved projects (Lok Sabha answer)",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247814",
+        "date": "2026-04-01"
+      }
+    ],
+    "verified": true,
+    "last_checked": "2026-12-06",
+    "history": [
+      {
+        "date": "2024-09-02",
+        "event": "Approved by the Union Cabinet",
+        "source": {
+          "title": "PIB, Cabinet approves Kaynes Semicon unit in Sanand",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2050859",
+          "date": "2024-09-02"
+        },
+        "status": "approved"
+      },
+      {
+        "date": "2026-03",
+        "event": "Commercial production started",
+        "source": {
+          "title": "India Semiconductor Mission: news and timeline (page updated 2 Dec 2026)",
+          "url": "https://ism.gov.in/",
+          "date": "2026-12-02"
+        },
+        "status": "commercial_production"
+      }
+    ],
+    "promises": []
+  },
+  {
+    "id": "hcl-foxconn-jewar",
+    "company": "HCL–Foxconn joint venture",
+    "partners": [
+      "HCL",
+      "Foxconn"
+    ],
+    "type": "osat_atmp",
+    "technology": "Display driver chip packaging",
+    "state": "Uttar Pradesh",
+    "city": "Jewar",
+    "lat": 28.13,
+    "lng": 77.55,
+    "investment_cr": 3706,
+    "approved_on": "2025-05-14",
+    "status": "under_construction",
+    "sources": [
+      {
+        "title": "India Semiconductor Mission: news and timeline (page updated 2 Dec 2026)",
+        "url": "https://ism.gov.in/",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "Business Standard: Cabinet approves HCL–Foxconn unit in Uttar Pradesh",
+        "url": "https://www.business-standard.com/industry/news/cabinet-hcl-foxconn-semiconductor-mission-uttar-pradesh-125051400805_1.html",
+        "date": "2025-05-14"
+      },
+      {
+        "title": "Business Today: PM launches Foxconn–HCL plant in Jewar",
+        "url": "https://www.businesstoday.in/india/story/made-in-india-chip-key-to-developed-nation-pm-modi-launches-foxconn-hcl-plant-in-jewar-517412-2026-02-21",
+        "date": "2026-02-21"
+      },
+      {
+        "title": "PIB, Cabinet approves HCL–Foxconn semiconductor unit in Uttar Pradesh",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2128604",
+        "date": "2025-05-14"
+      },
+      {
+        "title": "PIB, Semicon India Programme: details of approved projects (Lok Sabha answer)",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247814",
+        "date": "2026-04-01"
+      }
+    ],
+    "verified": true,
+    "last_checked": "2026-12-06",
+    "history": [
+      {
+        "date": "2025-05-14",
+        "event": "Approved by the Union Cabinet",
+        "source": {
+          "title": "PIB, Cabinet approves HCL–Foxconn semiconductor unit in Uttar Pradesh",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2128604",
+          "date": "2025-05-14"
+        },
+        "status": "approved"
+      },
+      {
+        "date": "2026-02-21",
+        "event": "Groundbreaking at YEIDA, Jewar",
+        "source": {
+          "title": "India Semiconductor Mission: news and timeline (page updated 2 Dec 2026)",
+          "url": "https://ism.gov.in/",
+          "date": "2026-12-02"
+        },
+        "status": "under_construction"
+      }
+    ],
+    "promises": [
+      {
+        "milestone": "Production start",
+        "original": {
+          "says": "2027 (government)",
+          "said_on": "2026-02-21",
+          "source": {
+            "title": "Business Today: PM launches Foxconn–HCL plant in Jewar",
+            "url": "https://www.businesstoday.in/india/story/made-in-india-chip-key-to-developed-nation-pm-modi-launches-foxconn-hcl-plant-in-jewar-517412-2026-02-21",
+            "date": "2026-02-21"
+          }
+        },
+        "latest": {
+          "says": "2028 (HCL)",
+          "said_on": "2026",
+          "source": {
+            "title": "MySmartPrice: HCL–Foxconn OSAT in Jewar targets 2028 operations",
+            "url": "https://www.mysmartprice.com/personal-tech/mobiles/mobiles-news/hcl-foxconn-osat-project-in-jewar-targets-2028-operations-20000-wafers-per-month/"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "sicsem-bhubaneswar",
+    "company": "SiCSem",
+    "partners": [],
+    "type": "compound_fab",
+    "technology": "Silicon carbide (SiC) compound semiconductor fab",
+    "state": "Odisha",
+    "city": "Bhubaneswar",
+    "lat": 20.3,
+    "lng": 85.82,
+    "investment_cr": 2066,
+    "approved_on": "2025-08-12",
+    "status": "approved",
+    "sources": [
+      {
+        "title": "India Semiconductor Mission: news and timeline (page updated 2 Dec 2026)",
+        "url": "https://ism.gov.in/",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "PIB press release PRID 2155459 (Cabinet approval of 4 projects)",
+        "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2155459",
+        "date": "2025-08-12"
+      },
+      {
+        "title": "YourStory: Govt approves four chip plants in 3 states",
+        "url": "https://yourstory.com/2025/08/govt-approves-four-chip-plants-in-3-states",
+        "date": "2025-08-12"
+      },
+      {
+        "title": "PIB, Semicon India Programme: details of approved projects (Lok Sabha answer)",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247814",
+        "date": "2026-04-01"
+      }
+    ],
+    "verified": true,
+    "last_checked": "2026-12-06",
+    "history": [
+      {
+        "date": "2025-08-12",
+        "event": "Approved by the Union Cabinet",
+        "source": {
+          "title": "PIB press release PRID 2155459 (Cabinet approval of 4 projects)",
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2155459",
+          "date": "2025-08-12"
+        },
+        "status": "approved"
+      },
+      {
+        "date": "2026-05",
+        "event": "Financial support agreement signed with ISM",
+        "source": {
+          "title": "India Semiconductor Mission: news and timeline (page updated 2 Dec 2026)",
+          "url": "https://ism.gov.in/",
+          "date": "2026-12-02"
+        }
+      }
+    ],
+    "promises": []
+  },
+  {
+    "id": "3dgs-bhubaneswar",
+    "company": "3D Glass Solutions",
+    "partners": [],
+    "type": "packaging_substrate",
+    "technology": "Glass-substrate advanced packaging",
+    "state": "Odisha",
+    "city": "Bhubaneswar",
+    "lat": 20.31,
+    "lng": 85.83,
+    "investment_cr": 1943,
+    "approved_on": "2025-08-12",
+    "status": "under_construction",
+    "sources": [
+      {
+        "title": "India Semiconductor Mission: news and timeline (page updated 2 Dec 2026)",
+        "url": "https://ism.gov.in/",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "PIB press release PRID 2155459 (Cabinet approval of 4 projects)",
+        "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2155459",
+        "date": "2025-08-12"
+      },
+      {
+        "title": "YourStory: Govt approves four chip plants in 3 states",
+        "url": "https://yourstory.com/2025/08/govt-approves-four-chip-plants-in-3-states",
+        "date": "2025-08-12"
+      },
+      {
+        "title": "PIB, Semicon India Programme: details of approved projects (Lok Sabha answer)",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247814",
+        "date": "2026-04-01"
+      }
+    ],
+    "verified": true,
+    "last_checked": "2026-12-06",
+    "history": [
+      {
+        "date": "2025-08-12",
+        "event": "Approved by the Union Cabinet",
+        "source": {
+          "title": "PIB press release PRID 2155459 (Cabinet approval of 4 projects)",
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2155459",
+          "date": "2025-08-12"
+        },
+        "status": "approved"
+      },
+      {
+        "date": "2026-02",
+        "event": "Financial support agreement signed with ISM",
+        "source": {
+          "title": "India Semiconductor Mission: news and timeline (page updated 2 Dec 2026)",
+          "url": "https://ism.gov.in/",
+          "date": "2026-12-02"
+        }
+      },
+      {
+        "date": "2026-04",
+        "event": "Groundbreaking in Bhubaneswar",
+        "source": {
+          "title": "India Semiconductor Mission: news and timeline (page updated 2 Dec 2026)",
+          "url": "https://ism.gov.in/",
+          "date": "2026-12-02"
+        },
+        "status": "under_construction"
+      }
+    ],
+    "promises": []
+  },
+  {
+    "id": "cdil-mohali",
+    "company": "Continental Device India (CDIL)",
+    "partners": [],
+    "type": "osat_atmp",
+    "technology": "Discrete semiconductor manufacturing expansion",
+    "state": "Punjab",
+    "city": "Mohali",
+    "lat": 30.7,
+    "lng": 76.72,
+    "investment_cr": 117,
+    "approved_on": "2025-08-12",
+    "status": "commercial_production",
+    "sources": [
+      {
+        "title": "India Semiconductor Mission: news and timeline (page updated 2 Dec 2026)",
+        "url": "https://ism.gov.in/",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "PIB press release PRID 2155459 (Cabinet approval of 4 projects)",
+        "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2155459",
+        "date": "2025-08-12"
+      },
+      {
+        "title": "YourStory: Govt approves four chip plants in 3 states",
+        "url": "https://yourstory.com/2025/08/govt-approves-four-chip-plants-in-3-states",
+        "date": "2025-08-12"
+      },
+      {
+        "title": "PIB, Semicon India Programme: details of approved projects (Lok Sabha answer)",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247814",
+        "date": "2026-04-01"
+      },
+      {
+        "title": "PIB, PM inaugurates SEMICON India 2026; CDIL and Suchi production lines inaugurated",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2311726",
+        "date": "2026-09-17"
+      }
+    ],
+    "verified": true,
+    "last_checked": "2026-12-06",
+    "history": [
+      {
+        "date": "2025-08-12",
+        "event": "Approved by the Union Cabinet",
+        "source": {
+          "title": "PIB press release PRID 2155459 (Cabinet approval of 4 projects)",
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2155459",
+          "date": "2025-08-12"
+        },
+        "status": "approved"
+      },
+      {
+        "date": "2026-09-17",
+        "event": "Commercial production started; ISM lists it among 5 producing units",
+        "source": {
+          "title": "PIB, PM inaugurates SEMICON India 2026; CDIL and Suchi production lines inaugurated",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2311726",
+          "date": "2026-09-17"
+        },
+        "status": "commercial_production"
+      }
+    ],
+    "promises": []
+  },
+  {
+    "id": "asip-andhra",
+    "company": "Advanced System in Package (ASIP) Technologies",
+    "partners": [],
+    "type": "osat_atmp",
+    "technology": "OSAT facility",
+    "state": "Andhra Pradesh",
+    "city": "Visakhapatnam",
+    "lat": 17.9,
+    "lng": 83.35,
+    "investment_cr": 480,
+    "approved_on": "2025-08-12",
+    "status": "under_construction",
+    "sources": [
+      {
+        "title": "India Semiconductor Mission: news and timeline (page updated 2 Dec 2026)",
+        "url": "https://ism.gov.in/",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "PIB press release PRID 2155459 (Cabinet approval of 4 projects)",
+        "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2155459",
+        "date": "2025-08-12"
+      },
+      {
+        "title": "Analytics India Mag: Foundation stone for ASIP facility in Visakhapatnam",
+        "url": "https://analyticsindiamag.com/ai-news/pm-modi-lays-foundation-stone-for-south-indias-first-ism-approved-semiconductor-facility-in-visakhapatnam",
+        "date": "2026-08-01"
+      },
+      {
+        "title": "PIB, Semicon India Programme: details of approved projects (Lok Sabha answer)",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247814",
+        "date": "2026-04-01"
+      },
+      {
+        "title": "PIB, PM to lay foundation stone of the ASIP semiconductor project in Visakhapatnam",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2292165",
+        "date": "2026-07-31"
+      }
+    ],
+    "verified": true,
+    "last_checked": "2026-12-06",
+    "history": [
+      {
+        "date": "2025-08-12",
+        "event": "Approved by the Union Cabinet",
+        "source": {
+          "title": "PIB press release PRID 2155459 (Cabinet approval of 4 projects)",
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2155459",
+          "date": "2025-08-12"
+        },
+        "status": "approved"
+      },
+      {
+        "date": "2026-08-01",
+        "event": "Foundation stone laid by the Prime Minister in Visakhapatnam",
+        "source": {
+          "title": "PIB, PM to lay foundation stone of the ASIP semiconductor project in Visakhapatnam",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2292165",
+          "date": "2026-07-31"
+        },
+        "status": "under_construction"
+      },
+      {
+        "date": "2026-10",
+        "event": "Financial support agreement signed with ISM",
+        "source": {
+          "title": "India Semiconductor Mission: news and timeline (page updated 2 Dec 2026)",
+          "url": "https://ism.gov.in/",
+          "date": "2026-12-02"
+        }
+      }
+    ],
+    "promises": []
+  },
+  {
+    "id": "crystal-matrix-dholera",
+    "company": "Crystal Matrix Limited",
+    "partners": [],
+    "type": "compound_fab",
+    "technology": "GaN compound semiconductor fab + ATMP, Mini/Micro-LED display",
+    "state": "Gujarat",
+    "city": "Dholera",
+    "lat": 22.26,
+    "lng": 72.2,
+    "investment_cr": null,
+    "approved_on": "2026-05-05",
+    "status": "approved",
+    "sources": [
+      {
+        "title": "India Semiconductor Mission: news and timeline (page updated 2 Dec 2026)",
+        "url": "https://ism.gov.in/",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "PIB press release PRID 2258116 (Cabinet approval of 2 projects)",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2258116",
+        "date": "2026-05-05"
+      }
+    ],
+    "verified": true,
+    "last_checked": "2026-12-06",
+    "history": [
+      {
+        "date": "2026-05-05",
+        "event": "Approved by the Union Cabinet",
+        "source": {
+          "title": "PIB press release PRID 2258116 (Cabinet approval of 2 projects)",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2258116",
+          "date": "2026-05-05"
+        },
+        "status": "approved"
+      }
+    ],
+    "promises": []
+  },
+  {
+    "id": "suchi-surat",
+    "company": "Suchi Semicon",
+    "partners": [],
+    "type": "osat_atmp",
+    "technology": "OSAT for discrete semiconductors",
+    "state": "Gujarat",
+    "city": "Surat",
+    "lat": 21.17,
+    "lng": 72.83,
+    "investment_cr": null,
+    "approved_on": "2026-05-05",
+    "status": "commercial_production",
+    "sources": [
+      {
+        "title": "India Semiconductor Mission: news and timeline (page updated 2 Dec 2026)",
+        "url": "https://ism.gov.in/",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "PIB press release PRID 2258116 (Cabinet approval of 2 projects)",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2258116",
+        "date": "2026-05-05"
+      },
+      {
+        "title": "DeshGujarat: Suchi Semicon begins commercial production",
+        "url": "https://deshgujarat.com/2026/09/17/suchi-semicon-begins-commercial-production-at-surat-facility-pm-modi-launches-it-virtually/",
+        "date": "2026-09-17"
+      },
+      {
+        "title": "PIB, PM inaugurates SEMICON India 2026; CDIL and Suchi production lines inaugurated",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2311726",
+        "date": "2026-09-17"
+      }
+    ],
+    "verified": true,
+    "last_checked": "2026-12-06",
+    "history": [
+      {
+        "date": "2026-05-05",
+        "event": "Approved by the Union Cabinet",
+        "source": {
+          "title": "PIB press release PRID 2258116 (Cabinet approval of 2 projects)",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2258116",
+          "date": "2026-05-05"
+        },
+        "status": "approved"
+      },
+      {
+        "date": "2026-09-17",
+        "event": "Commercial production started",
+        "source": {
+          "title": "PIB, PM inaugurates SEMICON India 2026; CDIL and Suchi production lines inaugurated",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2311726",
+          "date": "2026-09-17"
+        },
+        "status": "commercial_production"
+      }
+    ],
+    "promises": []
+  }
+]

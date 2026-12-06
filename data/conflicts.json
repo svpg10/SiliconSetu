@@ -1,0 +1,345 @@
+[
+  {
+    "id": "semicon2-outlay",
+    "metric": "Semicon 2.0 outlay",
+    "we_use": "₹1,27,500 crore",
+    "why": "Outlets rounded the official figure differently.",
+    "values": [
+      {
+        "value": "₹1,27,500 crore",
+        "scope": "Official figure",
+        "as_of": "2026-07-15",
+        "source": {
+          "title": "India Semiconductor Mission: Semicon 2.0",
+          "url": "https://ism.gov.in/schemes/semicon2.0/"
+        }
+      },
+      {
+        "value": "₹1.25 lakh crore",
+        "scope": "News report",
+        "as_of": "2026-07-15",
+        "source": {
+          "title": "Republic",
+          "url": "https://www.republicworld.com/business/union-cabinet-clears-india-semiconductor-mission-ism-2-point-0-outlay-extended-timeline-2026-07-15-132375"
+        }
+      },
+      {
+        "value": "₹1.28 lakh crore",
+        "scope": "News report",
+        "as_of": "2026-07-15",
+        "source": {
+          "title": "Inc42",
+          "url": "https://inc42.com/buzz/cabinet-approves-₹1-28-lakh-cr-semicon-2-0-to-boost-indias-chip-ecosystem/"
+        }
+      }
+    ],
+    "last_checked": "2026-12-06"
+  },
+  {
+    "id": "dli-companies",
+    "metric": "Companies supported under DLI",
+    "we_use": "24 with financial support, 105 with EDA tool support",
+    "why": "Each figure counts something different (financial support, EDA support, all startups in the scheme) at a different date.",
+    "values": [
+      {
+        "value": "24",
+        "scope": "Companies with DLI financial support",
+        "as_of": "2026",
+        "source": {
+          "title": "Lok Sabha answer AU479 annex: 24 companies with DLI support, 105 with EDA support",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU479_aSu6Tz.pdf"
+        }
+      },
+      {
+        "value": "105",
+        "scope": "Companies with EDA tool support",
+        "as_of": "2026",
+        "source": {
+          "title": "Lok Sabha answer AU479 annex: 24 companies with DLI support, 105 with EDA support",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU479_aSu6Tz.pdf"
+        }
+      },
+      {
+        "value": "23",
+        "scope": "Projects sanctioned (older count)",
+        "as_of": "2025",
+        "source": {
+          "title": "Tribune",
+          "url": "https://www.tribuneindia.com/news/business/india-accelerates-chip-design-ecosystem-with-23-projects-sanctioned-under-dli-scheme"
+        }
+      },
+      {
+        "value": "95",
+        "scope": "Startups under DLI (all kinds of support)",
+        "as_of": "2026-01-18",
+        "source": {
+          "title": "PIB press release PRID 2215755",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2215755"
+        }
+      }
+    ],
+    "last_checked": "2026-12-06"
+  },
+  {
+    "id": "c2s-institutions",
+    "metric": "Institutions in the C2S programme",
+    "we_use": "332 (latest reported), but only 113 are publicly listed",
+    "why": "305, 315 and 332 look like growth over time; 278 counts only institutions approved for advanced EDA tools; 113 is the public list, which has not kept up.",
+    "values": [
+      {
+        "value": "113",
+        "scope": "Organisations on the public list",
+        "as_of": "2026-12-06",
+        "source": {
+          "title": "C2S: list of 113 organisations",
+          "url": "https://www.c2s.gov.in/ListofOrganizations.jsp"
+        }
+      },
+      {
+        "value": "278",
+        "scope": "Institutions approved for advanced EDA tools",
+        "as_of": "2025",
+        "source": {
+          "title": "PIB press release PRID 2196422",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2196422"
+        }
+      },
+      {
+        "value": "305",
+        "scope": "Institutions",
+        "as_of": "2026-01",
+        "source": {
+          "title": "PIB backgrounder on C2S (Jan 2026)",
+          "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc2026118760301.pdf",
+          "date": "2026-01"
+        }
+      },
+      {
+        "value": "315",
+        "scope": "Universities, about 68,000 students",
+        "as_of": "2026-07-15",
+        "source": {
+          "title": "Business Today: Cabinet approves Semicon 2.0 (fab commissioning in 2028)",
+          "url": "https://www.businesstoday.in/latest/economy/story/cabinet-approves-semicon-2-with-budget-outlay-of-rs-1-27-lakh-crore-543132-2026-07-15",
+          "date": "2026-07-15"
+        }
+      },
+      {
+        "value": "332",
+        "scope": "Institutions, about 70,000 students trained",
+        "as_of": "2026-11-07",
+        "source": {
+          "title": "KNN India",
+          "url": "https://knnindia.co.in/news/newsdetails/sectors/government-launches-semicon-20-portal-approves-12-ecms-projects-worth-rs-7503-crore"
+        }
+      }
+    ],
+    "last_checked": "2026-12-06"
+  },
+  {
+    "id": "approved-projects",
+    "metric": "ISM-approved manufacturing projects",
+    "we_use": "12",
+    "why": "One unofficial site lists 13, adding projects that do not appear on any official page.",
+    "values": [
+      {
+        "value": "12",
+        "scope": "Projects under Semicon 1.0, over ₹1.64 lakh crore, 6 states",
+        "as_of": "2026-05-05",
+        "source": {
+          "title": "PIB press release PRID 2258116 (Cabinet approval of 2 projects)",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2258116",
+          "date": "2026-05-05"
+        }
+      },
+      {
+        "value": "13",
+        "scope": "Unofficial list including three projects with no official source",
+        "as_of": "2026",
+        "source": {
+          "title": "fidus.one",
+          "url": "https://fidus.one/india-semiconductor-mission/projects"
+        }
+      }
+    ],
+    "last_checked": "2026-12-06"
+  },
+  {
+    "id": "asip-location",
+    "metric": "Where the ASIP packaging unit is being built",
+    "we_use": "Tarluvada, Visakhapatnam",
+    "why": "Reports at approval named Tirupati; the foundation stone was laid near Visakhapatnam a year later.",
+    "values": [
+      {
+        "value": "Tirupati EMC",
+        "scope": "Reported at approval",
+        "as_of": "2025-08",
+        "source": {
+          "title": "Deccan Chronicle: ₹468 crore semiconductor unit to come up in Tirupati EMC",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/rs-468-crore-semiconductor-unit-to-come-up-in-tirupati-emc-1897392",
+          "date": "2025-08"
+        }
+      },
+      {
+        "value": "Tarluvada, Visakhapatnam",
+        "scope": "Foundation stone laid",
+        "as_of": "2026-08-01",
+        "source": {
+          "title": "Analytics India Mag: Foundation stone for ASIP facility in Visakhapatnam",
+          "url": "https://analyticsindiamag.com/ai-news/pm-modi-lays-foundation-stone-for-south-indias-first-ism-approved-semiconductor-facility-in-visakhapatnam",
+          "date": "2026-08-01"
+        }
+      }
+    ],
+    "last_checked": "2026-12-06"
+  },
+  {
+    "id": "hcl-foxconn-start",
+    "metric": "When HCL–Foxconn Jewar starts production",
+    "we_use": "Both shown: 2027 or 2028",
+    "why": "The government and the company give different years.",
+    "values": [
+      {
+        "value": "2027",
+        "scope": "Government",
+        "as_of": "2026-02-21",
+        "source": {
+          "title": "Business Today: PM launches Foxconn–HCL plant in Jewar",
+          "url": "https://www.businesstoday.in/india/story/made-in-india-chip-key-to-developed-nation-pm-modi-launches-foxconn-hcl-plant-in-jewar-517412-2026-02-21",
+          "date": "2026-02-21"
+        }
+      },
+      {
+        "value": "2028",
+        "scope": "HCL",
+        "as_of": "2026",
+        "source": {
+          "title": "MySmartPrice: HCL–Foxconn OSAT in Jewar targets 2028 operations",
+          "url": "https://www.mysmartprice.com/personal-tech/mobiles/mobiles-news/hcl-foxconn-osat-project-in-jewar-targets-2028-operations-20000-wafers-per-month/"
+        }
+      }
+    ],
+    "last_checked": "2026-12-06"
+  },
+  {
+    "id": "tata-fab-investment",
+    "metric": "Tata–PSMC Dholera fab investment",
+    "we_use": "₹91,526 crore",
+    "why": "The Cabinet announced a rounded figure; later releases give the exact project cost.",
+    "values": [
+      {
+        "value": "₹91,000 crore",
+        "scope": "At Cabinet approval",
+        "as_of": "2024-02-29",
+        "source": {
+          "title": "PIB press release PRID 2010132 (Cabinet approval of 3 projects)",
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2010132",
+          "date": "2024-02-29"
+        }
+      },
+      {
+        "value": "₹91,526 crore",
+        "scope": "Later official figure",
+        "as_of": "2026",
+        "source": {
+          "title": "PIB press release PRID 2247814 (project investment figures)",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247814"
+        }
+      }
+    ],
+    "last_checked": "2026-12-06"
+  },
+  {
+    "id": "chipin-shuttles",
+    "metric": "Shared wafer runs behind the 122 student designs",
+    "we_use": "Both shown: 5 or 6",
+    "why": "The same 122 designs from 46 institutions are credited to 5 shuttles in one report and 6 wafer runs in another.",
+    "values": [
+      {
+        "value": "5 shuttles",
+        "scope": "Dec 2024 to Nov 2025",
+        "as_of": "2025-12",
+        "source": {
+          "title": "Tribune",
+          "url": "https://www.tribuneindia.com/news/business/122-design-tapeouts-by-46-institutions-across-country-in-5-mpw-shuttles-organised-in-past-one-year-ministry-of-electronics-it"
+        }
+      },
+      {
+        "value": "6 wafer runs",
+        "scope": "At SCL Mohali",
+        "as_of": "2026",
+        "source": {
+          "title": "Swarajya",
+          "url": "https://swarajyamag.com/amp/story/tech/indias-semiconductor-talent-push-advances-as-46-institutions-complete-122-chip-submissions-via-six-shared-wafer-runs-at-scl-mohali"
+        }
+      }
+    ],
+    "last_checked": "2026-12-06"
+  },
+  {
+    "id": "asip-investment",
+    "metric": "ASIP Technologies investment (Andhra Pradesh)",
+    "we_use": "₹480 crore, the exact figure in the government's April 2026 list of approved projects.",
+    "why": "The approval-time figure was rounded in reports, and later official documents give slightly different amounts.",
+    "values": [
+      {
+        "value": "₹468 crore",
+        "scope": "News report at approval",
+        "as_of": "2025-08-12",
+        "source": {
+          "title": "YourStory",
+          "url": "https://yourstory.com/2025/08/govt-approves-four-chip-plants-in-3-states"
+        }
+      },
+      {
+        "value": "₹480 crore",
+        "scope": "Official list of approved projects (Lok Sabha answer)",
+        "as_of": "2026-04-01",
+        "source": {
+          "title": "PIB, Semicon India Programme: details of approved projects (Lok Sabha answer)",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247814",
+          "date": "2026-04-01"
+        }
+      },
+      {
+        "value": "over ₹460 crore",
+        "scope": "Official note before the foundation stone",
+        "as_of": "2026-07-31",
+        "source": {
+          "title": "PIB, PM to lay foundation stone of the ASIP semiconductor project in Visakhapatnam",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2292165",
+          "date": "2026-07-31"
+        }
+      }
+    ],
+    "last_checked": "2026-12-06"
+  },
+  {
+    "id": "suchi-investment",
+    "metric": "Suchi Semicon investment (Surat)",
+    "we_use": "Not published separately. The project page shows no figure, and the site's totals leave it out.",
+    "why": "The government gave one combined figure for the two projects approved on 5 May 2026; the per-unit amount appears only in news.",
+    "values": [
+      {
+        "value": "₹868 crore",
+        "scope": "News report (Suchi alone)",
+        "as_of": "2026-09-17",
+        "source": {
+          "title": "DeshGujarat: Suchi Semicon begins commercial production",
+          "url": "https://deshgujarat.com/2026/09/17/suchi-semicon-begins-commercial-production-at-surat-facility-pm-modi-launches-it-virtually/"
+        }
+      },
+      {
+        "value": "₹3,936 crore",
+        "scope": "Official figure for Suchi Semicon and Crystal Matrix together",
+        "as_of": "2026-05-05",
+        "source": {
+          "title": "PIB, Cabinet approves Crystal Matrix and Suchi Semicon",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2258116",
+          "date": "2026-05-05"
+        }
+      }
+    ],
+    "last_checked": "2026-12-06"
+  }
+]
