@@ -4,7 +4,7 @@
 
 It shows where the approved fabs and packaging units are, which government schemes exist, what you can apply to right now, and how a student gets into the chip industry. Every fact links to its official source.
 
-[![validate-and-build](https://github.com/svpg10/SiliconSetu/actions/workflows/validate-and-build.yml/badge.svg)](https://github.com/svpg10/SiliconSetu/actions/workflows/validate-and-build.yml)
+[![Checks](https://github.com/svpg10/SiliconSetu/actions/workflows/validate-and-build.yml/badge.svg?branch=main)](https://github.com/svpg10/SiliconSetu/actions/workflows/validate-and-build.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 > **Not a Government of India website.** SiliconSetu is not affiliated with or endorsed by MeitY or the India Semiconductor Mission (ISM). Always confirm details on [ism.gov.in](https://www.ism.gov.in) before you act on them.
