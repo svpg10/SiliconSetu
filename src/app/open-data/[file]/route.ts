@@ -5,7 +5,8 @@ export const dynamic = "force-static";
 export const dynamicParams = false;
 
 const csvCell = (v: unknown) => {
-  const s = v == null ? "" : String(v);
+  // A text cell starting with = + - @ tab or CR runs as a formula in spreadsheets, so prefix ' to keep it text.
+  const s = v == null ? "" : typeof v === "string" && /^[=+\-@\t\r]/.test(v) ? `'${v}` : String(v);
   return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
 };
 const csv = (rows: Record<string, unknown>[]) => [Object.keys(rows[0]), ...rows.map(Object.values)].map((r) => r.map(csvCell).join(",")).join("\n") + "\n";

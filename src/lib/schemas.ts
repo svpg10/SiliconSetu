@@ -1,9 +1,13 @@
 import { z } from "zod";
 
 // Single source of truth for data shapes (docs/DATA_MODEL.md).
+
+// Links are rendered as href, so only web links pass (no javascript:, data: and the like).
+export const WebUrl = z.url({ protocol: /^https?$/ });
+
 export const Source = z.object({
   title: z.string(),
-  url: z.string().url(),
+  url: WebUrl,
   date: z.string().optional(),
 });
 
@@ -51,7 +55,7 @@ export const SchemeSchema = z.object({
   summary: z.string(),
   what_you_get: z.array(z.string()),
   how_to_apply: z.string(),
-  official_url: z.string().url(),
+  official_url: WebUrl,
   status: z.enum(["open", "closed", "announced", "unknown"]),
   watch_out: z.array(z.string()).default([]),
   ...Meta,
@@ -67,7 +71,7 @@ export const CallSchema = z.object({
   opens: z.string().nullable(),
   closes: z.string().nullable(), // null = no closing date published
   window_note: z.string(),
-  apply_url: z.string().url(),
+  apply_url: WebUrl,
   ...Meta,
 });
 
@@ -111,7 +115,7 @@ export const PathwaySchema = z.object({
   title: z.string(),
   what_the_job_is: z.string(),
   core_skills: z.array(z.string()),
-  free_resources: z.array(z.object({ title: z.string(), url: z.string().url() })),
+  free_resources: z.array(z.object({ title: z.string(), url: WebUrl })),
   government_programmes: z.array(z.string()),
   first_steps: z.array(z.string()),
   ...Meta,
